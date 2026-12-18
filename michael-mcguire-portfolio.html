@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael McGuire | Supply Chain Manager</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            dark: '#09090b',
+            card: '#18181b',
+            accent: '#3b82f6'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .gradient-text {
+      background: linear-gradient(90deg, #60a5fa, #a78bfa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="bg-dark text-zinc-100 font-sans antialiased">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-md border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-xl font-semibold tracking-tight">MM</a>
+      <div class="hidden md:flex gap-8 text-sm">
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#experience" class="hover:text-white transition">Experience</a>
+        <a href="#skills" class="hover:text-white transition">Skills</a>
+        <a href="#projects" class="hover:text-white transition">Projects</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </div>
+      <a href="https://www.linkedin.com/in/michael-mcguire-1277a6158/" target="_blank" class="text-sm border border-zinc-700 px-4 py-2 rounded-full font-medium hover:bg-zinc-800 transition">LinkedIn</a>
+      <a href="mailto:Mikemcguire98@yahoo.com" class="text-sm bg-white text-dark px-4 py-2 rounded-full font-medium hover:bg-zinc-200 transition">Email Me</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center pt-20">
+    <div class="max-w-6xl mx-auto px-6 py-20">
+      <p class="text-accent font-medium mb-4 tracking-wider">SUPPLY CHAIN MANAGER</p>
+      <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+        Michael<br>
+        <span class="gradient-text">McGuire</span>
+      </h1>
+      <p class="text-xl md:text-2xl text-zinc-400 max-w-2xl mb-8 leading-relaxed">
+        Quality-driven Supply Chain Manager with expertise in inventory optimization, demand forecasting, S&OP, and cross-functional collaboration. Delivering efficient, profitable operations at scale.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#experience" class="bg-white text-dark px-6 py-3 rounded-full font-medium hover:bg-zinc-200 transition">View Experience</a>
+        <a href="https://www.linkedin.com/in/michael-mcguire-1277a6158/" target="_blank" class="border border-zinc-700 px-6 py-3 rounded-full font-medium hover:bg-zinc-800 transition">LinkedIn</a>
+        <a href="#contact" class="border border-zinc-700 px-6 py-3 rounded-full font-medium hover:bg-zinc-800 transition">Get in Touch</a>
+      </div>
+      <div class="mt-12 text-sm text-zinc-500">
+        Middlesex, NJ &nbsp;•&nbsp; Rutgers University (MS Supply Chain, in progress)
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-8">About Me</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+        <div class="space-y-4 text-zinc-300 leading-relaxed">
+          <img src="michael-photo.png" alt="Michael McGuire" class="w-48 h-48 rounded-2xl object-cover mb-6 border border-zinc-700 shadow-lg">
+          <p>I lead cross-functional teams that partner closely with commercial and sales to turn supply chain decisions into revenue growth. By aligning inventory, forecasting, and planning with market opportunities, I’ve helped generate millions in additional sales while simultaneously reducing inventory and improving service levels.</p>
+          <p>I specialize in demand forecasting, inventory optimization, and building collaborative processes that improve both reliability and profitability. Currently pursuing my MS in Supply Chain Management at Rutgers while driving continuous improvement at Sandoz.</p>
+        </div>
+        <div class="bg-card rounded-2xl p-8 border border-zinc-800">
+          <h3 class="font-semibold mb-4">Education</h3>
+          <div class="space-y-4 text-sm">
+            <div>
+              <div class="font-medium">Master of Supply Chain Management</div>
+              <div class="text-zinc-400">Rutgers University, New Brunswick, NJ • Sept 2022 – Present</div>
+            </div>
+            <div>
+              <div class="font-medium">Bachelor of Science, Supply Chain Management</div>
+              <div class="text-zinc-400">Rutgers University, New Brunswick, NJ • May 2019</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-24 border-t border-zinc-800 bg-zinc-950/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-12">Experience</h2>
+      <div class="space-y-8">
+        
+        <!-- Sandoz -->
+        <div class="bg-card rounded-2xl p-8 border border-zinc-800">
+          <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+            <div>
+              <h3 class="text-xl font-semibold">Supply Chain Manager</h3>
+              <div class="text-accent">Sandoz • Princeton, NJ</div>
+            </div>
+            <div class="text-sm text-zinc-400">September 2022 – Present</div>
+          </div>
+          <ul class="space-y-2 text-zinc-300 text-sm leading-relaxed">
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Led continuous improvement initiatives across inventory, warehouse operations, and logistics while strengthening supplier relationships, achieving 18% improvement in OTIF performance through proactive demand forecasting and gap analysis.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Partnered with 3PL providers to implement a structured supplier scorecard and formal S&OP cadence, significantly increasing end-to-end visibility and enabling focused daily performance calls that consistently drove targets to be met.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Planned and optimized the Ophthalmology Portfolio in close collaboration with Sales and Commercial teams, identifying upcoming market opportunities that generated $3 million in additional sales while simultaneously reducing inventory by 15%.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Partnered with Demand Planning and Commercial teams to analyze forecast changes and demand drivers, reducing stockouts by 22% and significantly improving overall supply reliability.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Developed and implemented Serialization readiness processes (SOPs, reports, supply & product readiness) in partnership with Quality, Warehouse, and Regulatory teams, ensuring full DSCSA compliance.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Created a comprehensive Business Continuity Plan focused on cyber-attack scenarios and designed a donations process expanding CSR initiatives while reducing waste.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Created 10+ ad-hoc analytical reports and KPI dashboards in Qlik and Excel that streamlined inventory readiness and strengthened business continuity planning.</li>
+          </ul>
+        </div>
+
+        <!-- L'Oreal Launch -->
+        <div class="bg-card rounded-2xl p-8 border border-zinc-800">
+          <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+            <div>
+              <h3 class="text-xl font-semibold">Senior Global Supply Chain Launch Planner</h3>
+              <div class="text-accent">L'Oréal • Clark, NJ</div>
+            </div>
+            <div class="text-sm text-zinc-400">July 2022 – September 2022</div>
+          </div>
+          <ul class="space-y-2 text-zinc-300 text-sm leading-relaxed">
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Collaborated with global Manufacturing, Supply Planning, and Commercial teams to manage supply-demand balance across 8 major product launches, mitigating risks and ensuring timely stakeholder communications.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Led S&OP launch review meetings with cross-functional partners, driving data-informed trade-off decisions and improving launch on-time execution by 25%.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Developed and maintained detailed launch timelines and supply plans, coordinating with internal manufacturing sites and external contract manufacturers.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Monitored launch progress and proactively resolved supply constraints, resulting in zero stockouts during the critical launch window for high-priority brands.</li>
+          </ul>
+        </div>
+
+        <!-- L'Oreal Promotional -->
+        <div class="bg-card rounded-2xl p-8 border border-zinc-800">
+          <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+            <div>
+              <h3 class="text-xl font-semibold">Senior Supply Chain Promotional Planner</h3>
+              <div class="text-accent">L'Oréal • Clark, NJ</div>
+            </div>
+            <div class="text-sm text-zinc-400">June 2019 – July 2022</div>
+          </div>
+          <ul class="space-y-2 text-zinc-300 text-sm leading-relaxed">
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Built strong partnerships with Development, Packaging, Assembly, Marketing, and Supply Planning teams to coordinate component delivery, production, and reworks, achieving 98% on-time material availability for promotional campaigns.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Partnered with 3PL providers to streamline production processes and reduce non-value-added steps, improving overall production timing and campaign readiness.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Collaborated with vendors and internal cross-functional groups while managing SAP MRP and APO planning, reducing excess/obsolete stock by 15% and improving forecast accuracy by 12%.</li>
+            <li class="flex gap-2"><span class="text-accent mt-1">▸</span> Worked directly with Assembly and Supply Planning teams to align production goals with customer demand, decreasing assembly delays by 20%.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-24 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-12">Skills & Expertise</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-card rounded-2xl p-6 border border-zinc-800">
+          <h3 class="font-semibold mb-4">ERP & Systems</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">SAP (MM, PP)</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">APO</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">ATTP</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Rapid Response</span>
+          </div>
+        </div>
+        <div class="bg-card rounded-2xl p-6 border border-zinc-800">
+          <h3 class="font-semibold mb-4">Analytics & Visualization</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Power BI</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Qlik</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Advanced Excel</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Python</span>
+          </div>
+        </div>
+        <div class="bg-card rounded-2xl p-6 border border-zinc-800">
+          <h3 class="font-semibold mb-4">Core Competencies</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">S&OP</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Inventory Optimization</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Procurement</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Demand Forecasting</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">DSCSA Compliance</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Business Continuity</span>
+            <span class="bg-zinc-800 px-3 py-1 rounded-full text-sm">Stakeholder Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-24 border-t border-zinc-800 bg-zinc-950/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-12">Relevant Projects & Leadership</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-card rounded-2xl p-8 border border-zinc-800">
+          <h3 class="text-xl font-semibold mb-3">Newark 2020 Economic Development Project</h3>
+          <div class="text-sm text-zinc-400 mb-4">Rutgers University • Jan 2019 – May 2019</div>
+          <p class="text-zinc-300 text-sm leading-relaxed">Partnered with local suppliers and major corporations (Prudential, PSE&G, Anheuser-Busch) to create 35+ strategic matches supporting Newark’s economic growth. Collaborated with faculty and fellow students to develop a reusable project template adopted by future cohorts. Presented findings at Supplier Summit.</p>
+        </div>
+        <div class="bg-card rounded-2xl p-8 border border-zinc-800">
+          <h3 class="text-xl font-semibold mb-3">Personal Analytics Project</h3>
+          <div class="text-sm text-zinc-400 mb-4">Python • Data Analysis</div>
+          <p class="text-zinc-300 text-sm leading-relaxed">Developed Python models to analyze MLB statistics and generate performance predictions, strengthening data analytics and forecasting capabilities applicable to demand planning and supply chain analytics.</p>
+        </div>
+        <div class="bg-card rounded-2xl p-8 border border-zinc-800">
+          <h3 class="text-xl font-semibold mb-3">Rutgers University Supply Chain Association (RUSCA)</h3>
+          <div class="text-sm text-zinc-400 mb-4">Leadership & Content</div>
+          <p class="text-zinc-300 text-sm leading-relaxed">Authored 20+ monthly newsletter articles on supply chain trends, fostering knowledge-sharing across the student community.</p>
+        </div>
+        <div class="bg-card rounded-2xl p-8 border border-zinc-800">
+          <h3 class="text-xl font-semibold mb-3">Middlesex High School Football Assistant Coach</h3>
+          <div class="text-sm text-zinc-400 mb-4">Leadership</div>
+          <p class="text-zinc-300 text-sm leading-relaxed">Collaborated with head coach and staff to mentor 40+ student-athletes through scouting, filming, and team development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Let's Connect</h2>
+      <p class="text-xl text-zinc-400 max-w-xl mx-auto mb-10">
+        I'm always open to discussing supply chain opportunities, collaborations, or how I can help optimize your operations.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="mailto:Mikemcguire98@yahoo.com" class="bg-white text-dark px-8 py-4 rounded-full font-medium text-lg hover:bg-zinc-200 transition">
+          Mikemcguire98@yahoo.com
+        </a>
+        <a href="https://www.linkedin.com/in/michael-mcguire-1277a6158/" target="_blank" class="border border-zinc-700 px-8 py-4 rounded-full font-medium text-lg hover:bg-zinc-800 transition">
+          LinkedIn Profile
+        </a>
+        <a href="tel:7327706473" class="border border-zinc-700 px-8 py-4 rounded-full font-medium text-lg hover:bg-zinc-800 transition">
+          (732) 770-6473
+        </a>
+      </div>
+      <div class="mt-10 text-zinc-500 text-sm">
+        Middlesex, NJ 08846
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-800 py-8 text-center text-sm text-zinc-500">
+    <div class="max-w-6xl mx-auto px-6">
+      © 2026 Michael McGuire. Built with care.
+    </div>
+  </footer>
+
+</body>
+</html>
